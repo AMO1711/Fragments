@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">FragmentsSnippet</string>
+    <string name="textoFragment1">Colocar Fragment1</string>
+    <string name="textoFragment2">Colocar Fragment2</string>
+    <string name="textoFragment1_boton">Este es el Fragment1</string>
+    <string name="textoFragment2_boton">Este es el Fragment2</string>
 </resources>
