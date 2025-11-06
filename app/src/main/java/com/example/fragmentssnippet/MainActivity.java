@@ -31,7 +31,11 @@ public class MainActivity extends AppCompatActivity {
         FragmentManager fm = getSupportFragmentManager();
         FragmentTransaction ft = fm.beginTransaction();
 
+        ft.setCustomAnimations(R.anim.fade_in, R.anim.slide_out, R.anim.fade_out, R.anim.slide_in);
+
         ft.replace(R.id.fragmentLayout, new Fragment1());
+
+        ft.addToBackStack(null);
 
         ft.commit();
     }
@@ -40,7 +44,11 @@ public class MainActivity extends AppCompatActivity {
         FragmentManager fm = getSupportFragmentManager();
         FragmentTransaction ft = fm.beginTransaction();
 
+        ft.setCustomAnimations(R.anim.fade_in, R.anim.slide_out, R.anim.fade_out, R.anim.slide_in);
+
         ft.replace(R.id.fragmentLayout, new Fragment2());
+
+        ft.addToBackStack(null);
 
         ft.commit();
     }
